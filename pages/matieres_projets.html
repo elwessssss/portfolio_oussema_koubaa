@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matières et projets - Portfolio de Oussema Koubaa</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <a href="../index.html" class="logo"><img src="../images/logo.png" alt="OK - Oussema Koubaa"></a>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="experiences.html">Expériences</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="matieres_projets.html" class="actif">Matières et projets</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="iit.html">IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <h1>Matières étudiées et projets réalisés</h1>
+
+        <p>
+            Cette page présente les principales matières de ma formation à
+            l'ISIM Sfax et à l'IIT, ainsi que les projets que j'ai réalisés,
+            du backend jusqu'à l'interface utilisateur.
+        </p>
+
+        <h2>Matières étudiées</h2>
+
+        <table>
+            <tr>
+                <th>Formation</th>
+                <th>Matière / Module</th>
+                <th>Contenu principal</th>
+            </tr>
+            <tr>
+                <td>IIT - 1ère année GI</td>
+                <td>Programmation Web I</td>
+                <td>HTML5, CSS3 et initiation au JavaScript</td>
+            </tr>
+            <tr>
+                <td>IIT - 1ère année GI</td>
+                <td>Algorithmique et programmation</td>
+                <td>Variables, conditions, boucles et fonctions</td>
+            </tr>
+            <tr>
+                <td>IIT - 1ère année GI</td>
+                <td>Bases de données</td>
+                <td>Modèle relationnel, SQL et conception</td>
+            </tr>
+            <tr>
+                <td>IIT - 1ère année GI</td>
+                <td>Programmation orientée objet</td>
+                <td>Classes, objets, héritage et encapsulation</td>
+            </tr>
+            <tr>
+                <td>ISIM - Licence Big Data</td>
+                <td>Programmation</td>
+                <td>Python, Java, C, algorithmique avancée</td>
+            </tr>
+            <tr>
+                <td>ISIM - Licence Big Data</td>
+                <td>Bases de données</td>
+                <td>SQL (MySQL), NoSQL (MongoDB), modélisation</td>
+            </tr>
+            <tr>
+                <td>ISIM - Licence Big Data</td>
+                <td>Ingénierie des données</td>
+                <td>Architecture ETL, collecte et transformation des données</td>
+            </tr>
+            <tr>
+                <td>ISIM - Licence Big Data</td>
+                <td>Data Science et Machine Learning</td>
+                <td>Pandas, NumPy, Scikit-Learn, analyse de données</td>
+            </tr>
+            <tr>
+                <td>ISIM - Licence Big Data</td>
+                <td>Développement web</td>
+                <td>HTML5, CSS3, JavaScript, PHP, MySQL, architecture MVC</td>
+            </tr>
+        </table>
+
+        <h2>Mes projets</h2>
+
+        <table>
+            <tr>
+                <th>Projet</th>
+                <th>Période</th>
+                <th>Contexte</th>
+                <th>Technologies principales</th>
+            </tr>
+            <tr>
+                <td>TourCom Advisor</td>
+                <td>Mars - Juin 2026</td>
+                <td>Stage de fin d'études - TourCom Advisor Tunisie</td>
+                <td>Python, FastAPI, React, MongoDB, Gemini API</td>
+            </tr>
+            <tr>
+                <td>Chiffrage analytique BTP</td>
+                <td>Depuis juin 2026</td>
+                <td>Projet en cours</td>
+                <td>Python, FastAPI, React, MongoDB, PWA</td>
+            </tr>
+            <tr>
+                <td>ExaGen</td>
+                <td>Mai - Août 2025</td>
+                <td>Projet d'innovation académique</td>
+                <td>FastAPI, Python, LLM, JavaScript</td>
+            </tr>
+            <tr>
+                <td>Wivo</td>
+                <td>2024</td>
+                <td>Hackathon Tunivision - équipe ENISO</td>
+                <td>PHP, JavaScript, MySQL, HTML5/CSS3</td>
+            </tr>
+        </table>
+
+        <section>
+            <h2>Projet 1 : ExaGen - plateforme éducative de génération d'examens par IA</h2>
+
+            <article>
+                <p><strong>Période :</strong> mai 2025 - août 2025.</p>
+                <p><strong>Contexte :</strong> projet d'innovation académique.</p>
+                <p><strong>Objectif :</strong> créer une plateforme intelligente
+                qui analyse automatiquement les supports de cours importés par
+                les enseignants et génère dynamiquement des sujets d'examens et
+                des questionnaires.</p>
+
+                <h3>Pipeline NLP et extraction de textes (backend FastAPI)</h3>
+                <p>
+                    J'ai conçu un module qui récupère et extrait le texte brut
+                    de documents PDF et TXT semi-structurés à l'aide de
+                    bibliothèques de parsing en Python.
+                </p>
+
+                <h3>Moteur de génération de questions par IA</h3>
+                <p>
+                    J'ai intégré des modèles de langage (LLM) via des API avec
+                    un prompt engineering rigoureux pour forcer des réponses
+                    structurées en JSON et éviter les hallucinations. J'ai aussi
+                    développé un algorithme de diversification des évaluations
+                    qui crée automatiquement des QCM, des questions à réponse
+                    courte et des sujets de synthèse, avec un niveau de
+                    difficulté paramétrable.
+                </p>
+
+                <h3>Frontend interactif</h3>
+                <p>
+                    J'ai développé une interface réactive en JavaScript natif
+                    (HTML5/CSS3) avec une zone de dépôt de fichiers par
+                    glisser-déposer (Drag and Drop File API).
+                </p>
+
+                <p>
+                    <strong>Technologies utilisées :</strong> FastAPI, Python,
+                    NLP, LLM (prompt engineering), JSON, JavaScript, HTML5/CSS3, Git.
+                </p>
+            </article>
+        </section>
+
+        <section>
+            <h2>Projet 2 : Wivo - plateforme e-commerce internationale</h2>
+
+            <article>
+                <p><strong>Période :</strong> 2024.</p>
+                <p><strong>Contexte :</strong> hackathon Tunivision, équipe ENISO.</p>
+                <p><strong>Objectif :</strong> concevoir et déployer un site
+                d'e-commerce adapté aux besoins de livraison et de paiement du
+                marché sud-africain.</p>
+                <ul>
+                    <li>Architecture MVC en PHP avec routage dynamique.</li>
+                    <li>Interface responsive en HTML5, CSS3 et JavaScript.</li>
+                    <li>Catalogue de produits dynamique avec filtres avancés et base de données MySQL.</li>
+                </ul>
+                <p>
+                    <strong>Technologies utilisées :</strong> PHP, JavaScript,
+                    HTML5/CSS3, MySQL, Git.
+                </p>
+            </article>
+        </section>
+
+        <section>
+            <h2>Projet 3 : TourCom Advisor - plateforme d'audit automatisée par IA</h2>
+
+            <article>
+                <p><strong>Période :</strong> mars 2026 - juin 2026.</p>
+                <p><strong>Contexte :</strong> stage de fin d'études chez TourCom Advisor Tunisie.</p>
+                <p>
+                    Plateforme web destinée au réseau d'agences de voyages :
+                    audit automatisé, moteur de scoring en Python, rapports
+                    générés par l'IA Gemini, API FastAPI sécurisée avec JWT,
+                    base MongoDB et interface React. Les détails sont disponibles
+                    dans la page <a href="experiences.html">Expériences</a>.
+                </p>
+                <p>
+                    <strong>Technologies utilisées :</strong> Python, FastAPI,
+                    Google Gemini API, JWT, React, TypeScript, TailwindCSS,
+                    MongoDB.
+                </p>
+            </article>
+        </section>
+
+        <section>
+            <h2>Projet 4 : plateforme de chiffrage analytique BTP</h2>
+
+            <article>
+                <p><strong>Période :</strong> depuis juin 2026 (projet en cours).</p>
+                <p>
+                    Application web progressive (PWA) pour la dématérialisation
+                    des fiches d'analyse de prix, le calcul automatisé des coûts
+                    de chantiers et la génération de mémoires techniques
+                    justificatifs par IA. Elle fonctionne aussi hors-ligne grâce
+                    aux Service Workers et à IndexedDB.
+                </p>
+                <p>
+                    <strong>Technologies utilisées :</strong> Python, FastAPI,
+                    Google Gemini API, MongoDB, Beanie ODM, Pydantic, React,
+                    Vite, Chart.js.
+                </p>
+            </article>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Oussema Koubaa - Sfax, route Tunis</p>
+        <p>Téléphone : +216 96 924 856</p>
+        <p><a href="mailto:koubaaoussema02@gmail.com">koubaaoussema02@gmail.com</a></p>
+        <p>
+            <a href="https://www.linkedin.com/in/oussema-koubaa" target="_blank">LinkedIn</a> |
+            <a href="https://github.com/TON-COMPTE" target="_blank">GitHub</a>
+        </p>
+    </footer>
+
+</body>
+</html>

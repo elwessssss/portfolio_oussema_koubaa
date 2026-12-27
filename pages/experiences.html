@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expériences - Portfolio de Oussema Koubaa</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <a href="../index.html" class="logo"><img src="../images/logo.png" alt="OK - Oussema Koubaa"></a>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="experiences.html" class="actif">Expériences</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="matieres_projets.html">Matières et projets</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="iit.html">IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <h1>Mes expériences et projets professionnels</h1>
+
+        <p>
+            Cette page présente mon stage de fin d'études, mon projet
+            professionnel en cours, ma participation à un hackathon ainsi que
+            mon engagement associatif.
+        </p>
+
+        <table>
+            <tr>
+                <th>Période</th>
+                <th>Organisme / Projet</th>
+                <th>Rôle</th>
+                <th>Type</th>
+            </tr>
+            <tr>
+                <td>Mars 2026 - Juin 2026</td>
+                <td>TourCom Advisor Tunisie</td>
+                <td>Développeur Full-Stack et Data</td>
+                <td>Stage de fin d'études (4 mois)</td>
+            </tr>
+            <tr>
+                <td>Depuis juin 2026</td>
+                <td>Plateforme de chiffrage analytique BTP</td>
+                <td>Développeur Full-Stack et Data</td>
+                <td>Projet en cours</td>
+            </tr>
+            <tr>
+                <td>2024</td>
+                <td>Hackathon Tunivision (équipe ENISO)</td>
+                <td>Développeur Full-Stack</td>
+                <td>Hackathon</td>
+            </tr>
+            <tr>
+                <td>2024 - 2025</td>
+                <td>Club Microsoft Tech</td>
+                <td>Vice-président</td>
+                <td>Engagement associatif</td>
+            </tr>
+            <tr>
+                <td>2023 - 2024</td>
+                <td>Club Gamezone</td>
+                <td>Gestionnaire de médias</td>
+                <td>Engagement associatif</td>
+            </tr>
+            <tr>
+                <td>2018 - 2019</td>
+                <td>Youthmore</td>
+                <td>Ambassadeur</td>
+                <td>Engagement associatif</td>
+            </tr>
+        </table>
+
+        <section>
+            <h2>Stage de fin d'études : TourCom Advisor Tunisie</h2>
+
+            <article>
+                <p><strong>Poste :</strong> Développeur Full-Stack et Data.</p>
+                <p><strong>Lieu :</strong> TourCom Advisor Tunisie.</p>
+                <p><strong>Durée :</strong> 4 mois (mars 2026 - juin 2026).</p>
+                <p><strong>Objectif :</strong> concevoir, développer et déployer
+                TourCom Advisor, une plateforme web d'audit automatisée
+                intégrant un moteur d'intelligence artificielle de génération de
+                recommandations stratégiques pour le réseau d'agences de voyages.</p>
+
+                <h3>Moteur de recommandation et IA (Data Science)</h3>
+                <ul>
+                    <li>Conception d'un moteur de scoring dynamique en Python (ScoringEngine), reposant sur une architecture Data-Driven (JSON) qui gère la pondération par secteur et les influences croisées entre expertises et spécialisations.</li>
+                    <li>Validation de la robustesse de l'algorithme par des simulations de Monte-Carlo.</li>
+                    <li>Intégration de l'API Google Gemini (2.5 Flash) pour générer des rapports d'audit hybrides et personnalisés de manière asynchrone (AIAdvisor).</li>
+                </ul>
+
+                <h3>Architecture et backend</h3>
+                <ul>
+                    <li>Développement d'une API RESTful asynchrone avec FastAPI.</li>
+                    <li>Mise en place d'un système d'authentification et d'autorisation sécurisé basé sur OAuth2 et les jetons JWT, avec hachage des mots de passe.</li>
+                    <li>Conception modulaire séparant la logique d'authentification, le traitement métier de l'audit et l'intégration des services externes (actualités et IA).</li>
+                </ul>
+
+                <h3>Base de données NoSQL</h3>
+                <ul>
+                    <li>Modélisation et intégration d'une base de données MongoDB pour la persistance asynchrone des agences, des sessions d'audit, des historiques d'analyses et des rapports générés par l'IA.</li>
+                    <li>Stockage flexible des questionnaires dynamiques, sans modification du schéma de la base.</li>
+                </ul>
+
+                <h3>Interface utilisateur (Frontend)</h3>
+                <ul>
+                    <li>Développement d'une application monopage (SPA) réactive avec React.js, TypeScript et Vite.</li>
+                    <li>Gestion de l'état global de l'audit et de l'utilisateur avec Zustand.</li>
+                    <li>Création d'une expérience utilisateur moderne avec TailwindCSS, Framer Motion pour les animations et Recharts pour la visualisation des scores.</li>
+                    <li>Affichage des rapports IA avec react-markdown.</li>
+                </ul>
+
+                <p>
+                    <strong>Technologies utilisées :</strong> Python, FastAPI,
+                    Google Gemini API, JWT, simulations de Monte-Carlo, React 19,
+                    TypeScript, Vite, Zustand, TailwindCSS, Framer Motion,
+                    Recharts, MongoDB (NoSQL), architecture Data-Driven (JSON).
+                </p>
+            </article>
+        </section>
+
+        <section>
+            <h2>Projet en cours : plateforme de chiffrage analytique BTP</h2>
+
+            <article>
+                <p><strong>Période :</strong> depuis juin 2026.</p>
+                <p><strong>Objectif :</strong> développer une plateforme web
+                progressive (PWA) de dématérialisation des fiches d'analyse de
+                prix, de calcul automatisé des coûts de chantiers (déboursé sec,
+                prix de vente) et de génération automatique de rapports de
+                crédibilité technique (mémoires techniques justificatifs) grâce
+                à l'IA Gemini.</p>
+
+                <h3>Calcul des coûts et IA</h3>
+                <ul>
+                    <li>Conception d'un moteur de calcul de coûts multidimensionnel qui automatise la tarification en cascade : déboursé sec, frais généraux, marges bénéficiaires, coefficients de perte et rendement de main-d'œuvre.</li>
+                    <li>Mise en place d'un algorithme d'actualisation globale des prix de base pour ajuster tout le catalogue d'ouvrages face aux fluctuations de l'inflation à Tunis.</li>
+                    <li>Intégration du modèle gemini-2.5-flash-preview pour analyser les ratios financiers des devis et générer des argumentaires de crédibilité technique.</li>
+                </ul>
+
+                <h3>Modélisation des données</h3>
+                <ul>
+                    <li>Conception de schémas de documents flexibles avec MongoDB et l'ODM Beanie pour structurer des fiches de sous-détails d'ouvrages hétérogènes.</li>
+                    <li>Développement de modèles de validation des données avec Pydantic côté API.</li>
+                </ul>
+
+                <h3>Frontend, PWA et mode hors-ligne</h3>
+                <ul>
+                    <li>Interface React / Vite reproduisant les grilles physiques de chiffrage, avec des visualisations de répartition des coûts en SVG et Chart.js.</li>
+                    <li>Configuration de l'application en PWA avec des Service Workers et IndexedDB pour la simulation de prix hors-ligne.</li>
+                </ul>
+
+                <p>
+                    <strong>Technologies utilisées :</strong> Python, FastAPI,
+                    Google Gemini API, MongoDB (NoSQL), Beanie ODM, Pydantic,
+                    React 19, Vite, Chart.js, PWA (Service Workers, IndexedDB).
+                </p>
+            </article>
+        </section>
+
+        <section>
+            <h2>Hackathon Tunivision 2024 : Wivo</h2>
+
+            <article>
+                <p><strong>Rôle :</strong> Développeur Full-Stack (équipe ENISO).</p>
+                <p><strong>Année :</strong> 2024.</p>
+                <p><strong>Objectif :</strong> concevoir et déployer un site
+                d'e-commerce international adapté aux besoins de livraison et de
+                paiement du marché sud-africain.</p>
+
+                <h3>Travail réalisé</h3>
+                <ul>
+                    <li>Développement du backend en PHP avec une architecture MVC et un routage dynamique.</li>
+                    <li>Intégration d'une interface responsive en HTML5, CSS3 et JavaScript pour un parcours d'achat fluide.</li>
+                    <li>Conception d'un catalogue de produits dynamique avec filtres avancés et base de données relationnelle.</li>
+                </ul>
+
+                <p>
+                    <strong>Technologies utilisées :</strong> PHP, JavaScript,
+                    HTML5/CSS3, MySQL, Git.
+                </p>
+            </article>
+        </section>
+
+        <section>
+            <h2>Engagement associatif et leadership</h2>
+
+            <article>
+                <h3>Vice-président - Club Microsoft Tech (2024 - 2025)</h3>
+                <p>
+                    J'ai participé à l'organisation des activités du club,
+                    à la coordination de l'équipe et à la préparation des
+                    événements destinés aux étudiants.
+                </p>
+            </article>
+
+            <article>
+                <h3>Gestionnaire de médias - Club Gamezone (2023 - 2024)</h3>
+                <p>
+                    Je m'occupais de la communication des activités du club et
+                    de la gestion des publications sur les réseaux sociaux.
+                </p>
+            </article>
+
+            <article>
+                <h3>Ambassadeur - Youthmore (2018 - 2019)</h3>
+                <p>
+                    J'ai représenté l'organisation auprès des jeunes et
+                    participé à la promotion de ses activités.
+                </p>
+            </article>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Oussema Koubaa - Sfax, route Tunis</p>
+        <p>Téléphone : +216 96 924 856</p>
+        <p><a href="mailto:koubaaoussema02@gmail.com">koubaaoussema02@gmail.com</a></p>
+        <p>
+            <a href="https://www.linkedin.com/in/oussema-koubaa" target="_blank">LinkedIn</a> |
+            <a href="https://github.com/TON-COMPTE" target="_blank">GitHub</a>
+        </p>
+    </footer>
+
+</body>
+</html>
